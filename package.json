@@ -1,0 +1,11 @@
+{
+  "name": "vitest-browser-stubbed-websocket",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@vitest/browser": "5.2.0-beta.3",
+    "@vitest/browser-playwright": "5.2.0-beta.3",
+    "playwright": "1.66.1",
+    "vitest": "5.2.0-beta.3"
+  }
+}
